@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "pnpm tauri dev",
-    "build": "pnpm tauri build",
+    "build": "vite  build",
     "tauri": "tauri",
+    "build:tauri": "pnpm tauri build",
     "dev:renderer": "vite",
     "build:renderer": "vite build",
     "typecheck": "tsc --noEmit",
